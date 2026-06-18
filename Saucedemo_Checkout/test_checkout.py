@@ -1,6 +1,4 @@
 # This test case verifies the complete checkout flow on the Saucedemo website.
-import sys
-sys.path.append("D:/QA/QA Assignment")
 from conftest import *
 from playwright.sync_api import Page, expect
 

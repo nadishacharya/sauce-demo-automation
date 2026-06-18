@@ -1,6 +1,4 @@
 # This test suite verifies the login page functionality of the Sauce Demo website.
-import sys
-sys.path.append("D:/QA/QA Assignment")
 from conftest import BASE_URL
 from playwright.sync_api import Page, expect
 
